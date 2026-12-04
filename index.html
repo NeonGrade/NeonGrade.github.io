@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yusen (Simon) Nie</title>
+<meta name="description" content="Yusen (Simon) Nie — M.S. student in Computer Aided Engineering at Eastern Michigan University. Finite element modeling of defects and fracture, printed flexible electronics, structural reliability.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a researcher's homepage, read by faculty in two minutes: calm, exact, nothing inflated.
+   IDEA: a journal page whose figure is the work itself — a printed trace on a soft strip, meshed at a notch.
+   PICTURE: schematic SVG: TPU strip in tension, silver filaments at 30°, crack-tip spider mesh with a strain halo.
+   COLOUR and TYPE: white ground, near-black ink, ultramarine accent, silver grey; Spectral headings, Inter text.
+   LAYOUT: one reading column up to 1080px; first screen = name, status, links beside the figure; sections below. */
+:root{color-scheme:light;--bg:#ffffff;--ink:#14110f;--mute:#555a66;--line:#e3e5ec;--soft:#f4f6fc;--acc:#1d2bd8;--tpu:#e8ecf8;--tpu-edge:#b9c1dc;--silver:#8d95a3}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0d0e18;--ink:#e9e9f1;--mute:#a3a8b8;--line:#262a3d;--soft:#141729;--acc:#9aa4ff;--tpu:#1a1f36;--tpu-edge:#3a4266;--silver:#c9ced8}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d0e18;--ink:#e9e9f1;--mute:#a3a8b8;--line:#262a3d;--soft:#141729;--acc:#9aa4ff;--tpu:#1a1f36;--tpu-edge:#3a4266;--silver:#c9ced8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--acc);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{border-bottom:1px solid var(--line);background:var(--bg)}
+.nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding-block:14px}
+.nav b{font-family:Spectral,Georgia,serif;font-size:19px;margin-right:auto}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:6px 0}.nav a:hover{color:var(--acc)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+</style>
+<nav class="nav" aria-label="Sections"><div class="wrap">
+ <b>Yusen (Simon) Nie</b>
+ <a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{padding-block:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,52px);line-height:1.05}
+.role{font-size:18px;margin:12px 0 18px;color:var(--mute)}
+.status{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 18px}
+.status strong{display:block;font-weight:600;margin-bottom:2px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:15px}
+.links a:hover{border-color:var(--acc);color:var(--acc)}
+figure{margin:0}
+.pic svg{width:100%;height:auto;display:block}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.pic{order:2}}
+</style>
+<header class="wrap hero">
+ <div>
+  <h1>Yusen (Simon) Nie</h1>
+  <p class="role">M.S. student in Computer Aided Engineering, Eastern Michigan University · Graduate Research Assistant with Professor Rui Chen</p>
+  <p>I build finite element models of defects and cracks and check them against measurements I take myself. My work so far has been on the reliability of direct-written flexible conductors and on finite element design for strain-based crack detection.</p>
+  <p class="status"><strong>Applying to Ph.D. programs for Fall 2027</strong>Computational solid mechanics, fracture and damage, structural reliability, and the mechanics of printed and flexible devices.</p>
+  <div class="links">
+   <a href="https://scholar.google.com/citations?user=8UepSK8AAAAJ&amp;hl=en">Google Scholar</a>
+   <a href="https://www.linkedin.com/in/yusen-n-7922a932b">LinkedIn</a>
+   <a href="https://github.com/NeonGrade">GitHub</a>
+   <a href="#contact">Email</a>
+  </div>
+ </div>
+ <figure class="pic">
+  <svg viewBox="0 80 560 205" role="img" aria-labelledby="figt">
+   <title id="figt">Schematic of silver filaments printed on a soft strip under tension, with a refined crack-tip mesh at an edge notch</title>
+   <defs>
+    <pattern id="fil" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+     <line x1="0" y1="5.5" x2="11" y2="5.5" stroke="var(--silver)" stroke-width="7.2"/>
+    </pattern>
+    <radialGradient id="halo" cx="300" cy="120" r="120" gradientUnits="userSpaceOnUse">
+     <stop offset="0" stop-color="var(--acc)" stop-opacity=".55"/>
+     <stop offset=".35" stop-color="var(--acc)" stop-opacity=".18"/>
+     <stop offset="1" stop-color="var(--acc)" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="strip"><path d="M40 92 H284 L300 122 L316 92 H520 a12 12 0 0 1 12 12 V260 a12 12 0 0 1 -12 12 H40 a12 12 0 0 1 -12 -12 V104 a12 12 0 0 1 12 -12Z"/></clipPath>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="var(--mute)"/></marker>
+   </defs>
+   <path d="M40 92 H284 L300 122 L316 92 H520 a12 12 0 0 1 12 12 V260 a12 12 0 0 1 -12 12 H40 a12 12 0 0 1 -12 -12 V104 a12 12 0 0 1 12 -12Z" fill="var(--tpu)" stroke="var(--tpu-edge)" stroke-width="1.5"/>
+   <g clip-path="url(#strip)">
+    <rect x="28" y="92" width="504" height="180" fill="url(#halo)"/>
+    <rect x="28" y="176" width="504" height="46" fill="url(#fil)" opacity=".95"/>
+    <rect x="28" y="176" width="504" height="46" fill="none" stroke="var(--silver)" stroke-width="1"/>
+    <g fill="none" stroke="var(--acc)" stroke-width=".9" opacity=".75">
+     <path d="M288 122 A12 12 0 0 0 312 122"/><path d="M276 122 A24 24 0 0 0 324 122"/><path d="M260 122 A40 40 0 0 0 340 122"/><path d="M238 122 A62 62 0 0 0 362 122"/><path d="M208 122 A92 92 0 0 0 392 122"/>
+     <path d="M300 122 L392 122 M300 122 L388.9 145.8 M300 122 L379.7 168 M300 122 L365 187 M300 122 L346 201.7 M300 122 L323.8 210.9 M300 122 L300 214 M300 122 L276.2 210.9 M300 122 L254 201.7 M300 122 L235 187 M300 122 L220.3 168 M300 122 L211.1 145.8 M300 122 L208 122"/>
+    </g>
+   </g>
+   <circle cx="300" cy="122" r="3.2" fill="var(--acc)"/>
+   <line x1="26" y1="182" x2="4" y2="182" stroke="var(--mute)" stroke-width="2" marker-end="url(#ar)"/>
+   <line x1="534" y1="182" x2="556" y2="182" stroke="var(--mute)" stroke-width="2" marker-end="url(#ar)"/>
+  </svg>
+  <figcaption>Schematic: silver-ink filaments printed at 30° on a thermoplastic polyurethane strip under tension, with a refined crack-tip mesh at an edge notch.</figcaption>
+ </figure>
+</header>
+
+<style>
+.band{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.band h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:var(--bg)}
+.card h3{font-size:22px;margin-bottom:4px}
+.meta{font-size:14px;color:var(--mute);margin:0 0 10px}
+.card ul{padding-left:1.1em;margin:8px 0 0}.card li{margin:4px 0}
+.note{font-size:14px;color:var(--mute)}
+</style>
+<section id="research" class="band"><div class="wrap">
+ <h2>Research</h2>
+ <div class="grid2">
+  <article class="card">
+   <h3>Printing path and the reliability of direct-written flexible circuits</h3>
+   <p class="meta">Eastern Michigan University · 2025–present · with Professor Rui Chen</p>
+   <ul>
+    <li>Designed silver-ink trace layouts in KiCad and fabricated conductors on thermoplastic polyurethane (TPU) by direct writing, comparing printing-path angles of 0°, 30°, 60°, and 90° and selected filament spacings.</li>
+    <li>Ran tensile tests with continuous electrical resistance measurement at 5 Hz, linking process choices to the electrical response during deformation.</li>
+    <li>Built ANSYS shell models of the imperfections observed in printed traces (slots, edge notches, interfacial gaps, extrusion features) with local mesh refinement to study strain localization.</li>
+    <li>Found that a model with one idealized defect cannot reproduce every measured trend, and reported the simulations as evidence for mechanisms rather than as specimen-level predictions.</li>
+   </ul>
+   <p class="note">Result: first-author paper and oral presentation, IEEE ECTC 2026.</p>
+  </article>
+  <article class="card">
+   <h3>Finite element design for strain-based crack detection</h3>
+   <p class="meta">Eastern Michigan University · 2025–present · with Professor Rui Chen</p>
+   <ul>
+    <li>Built two-dimensional plane-strain and three-dimensional ANSYS models of pre-cracked tensile specimens, with the crack represented as two separated faces.</li>
+    <li>Extracted elastic and plastic strain systematically at fixed locations, crack lengths, loads, and time steps, so that models could be compared quantitatively rather than by contour plots.</li>
+   </ul>
+   <p class="note">First-author manuscript submitted, October 2026. Details will be added after publication.</p>
+  </article>
+  <article class="card">
+   <h3>Computational chemistry and modeling</h3>
+   <p class="meta">Beibu Gulf University · 2022–2024 · Research Assistant</p>
+   <ul>
+    <li>Supported computational modeling, Python analysis, and manuscript development for two peer-reviewed ACS Omega articles on reaction mechanisms and fuel chemistry.</li>
+   </ul>
+  </article>
+  <article class="card">
+   <h3>Interests</h3>
+   <ul>
+    <li>Computational solid mechanics; finite element modeling of defects and fracture</li>
+    <li>Damage, failure, and reliability of printed, flexible, and soft structures</li>
+    <li>Structural damage sensing and model validation against experiments</li>
+    <li>Mechanics-informed machine learning and automated simulation</li>
+   </ul>
+  </article>
+ </div>
+</div></section>
+
+<style>
+.pubs{list-style:none;padding:0;margin:0;display:grid;gap:16px;max-width:860px}
+.pubs li{padding-left:16px;border-left:2px solid var(--line)}
+.pubs .t{font-weight:600}.pubs .v{color:var(--mute);font-size:15px}
+.pubs a{overflow-wrap:anywhere}
+</style>
+<section id="publications" class="band"><div class="wrap">
+ <h2>Publications</h2>
+ <ol class="pubs">
+  <li><span class="t">Printing Path Optimization for Reliability Enhancement in Direct-Writing Flexible Circuits.</span><br><b>Nie, Y.</b>, McGinnis, L., and Chen, R.<br><span class="v">2026 IEEE 76th Electronic Components and Technology Conference (ECTC). First author; oral presentation.</span></li>
+  <li><span class="t">Theoretical Study of the Decomposition Reactions of 2-Vinylfuran.</span><br>He, W., Zhang, Q., Chen, K., <b>Nie, Y.</b>, Li, Y., Zhu, L., and Shen, K.<br><span class="v">ACS Omega 9(17), 19063–19070 (2024). <a href="https://doi.org/10.1021/acsomega.3c09818">doi:10.1021/acsomega.3c09818</a></span></li>
+  <li><span class="t">Theoretical and Modeling Study about the Low-Temperature Reaction Mechanism Between Oxymethylene Ether-2 (OME2) Radicals and O<sub>2</sub>.</span><br>He, W., Chen, K., <b>Nie, Y.</b>, Luo, Q., Zhu, L., and Shen, K.<br><span class="v">ACS Omega 8(39), 36008–36015 (2023). <a href="https://doi.org/10.1021/acsomega.3c04055">doi:10.1021/acsomega.3c04055</a></span></li>
+  <li><span class="t">Manuscript under submission</span><br><span class="v">First-author manuscript on finite element design for strain-based crack detection, submitted October 2026.</span></li>
+ </ol>
+</div></section>
+
+<style>
+.rows{display:grid;gap:14px;max-width:860px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .d{color:var(--mute);font-size:15px;white-space:nowrap}
+.row p{grid-column:1/-1;margin:0;color:var(--mute);font-size:15px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education" class="band"><div class="wrap">
+ <h2>Education</h2>
+ <div class="rows">
+  <div class="row"><strong>M.S., Computer Aided Engineering — Eastern Michigan University</strong><span class="d">Expected Apr 2027</span><p>GPA 4.00/4.00 · Graduate Research and Teaching Assistant · Coursework: Advanced Finite Element Analysis, Computer-Aided Engineering, Computer-Aided Manufacturing, Computer Vision and Machine Learning for Engineering Applications, Advanced Machine Learning, Design of Experiments</p></div>
+  <div class="row"><strong>B.S., Mechanical Engineering Technology — Eastern Michigan University</strong><span class="d">Apr 2025</span><p>GPA 4.00/4.00 · Summa Cum Laude</p></div>
+  <div class="row"><strong>B.Eng., Vehicle Engineering — Beibu Gulf University, China</strong><span class="d">Jun 2025</span><p>3+1 joint program with Eastern Michigan University</p></div>
+ </div>
+</div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+.cols h3{font-size:21px;margin-bottom:10px}
+.cols ul{padding-left:1.1em;margin:0}.cols li{margin:6px 0}
+</style>
+<section id="teaching" class="band"><div class="wrap">
+ <h2>Teaching, projects, and skills</h2>
+ <div class="cols">
+  <div>
+   <h3>Teaching and service</h3>
+   <ul>
+    <li>Graduate Teaching Assistant, Eastern Michigan University (2025–present): EECE 256 Engineering Programming Fundamentals, PDET 224 Solid Modeling, CEET 151 Introduction to Computing in Engineering Technology.</li>
+    <li>International Program Assistant, Eastern Michigan University (2024–2025): course registration, onboarding, and program documentation.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Selected projects</h3>
+   <ul>
+    <li>EmotionTrack (2025): four-class facial-expression classification in PyTorch and OpenCV on FER2013, with augmentation, class weighting, and webcam inference.</li>
+    <li>Industrial conveyor automation (2026): CompactLogix PLC logic in Studio 5000, including I/O mapping, timers, interlocks, and drive commands.</li>
+    <li>FlexRide detachable scooter seat and table (2024–2025, senior design): designed and fabricated with Inventor, CAD/CAM, and CNC machining.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Skills</h3>
+   <ul>
+    <li>Simulation: ANSYS Mechanical, Siemens NX Advanced Simulation, structural FEA, local mesh refinement, crack and defect modeling</li>
+    <li>Experiments: direct writing, tensile testing, resistance measurement</li>
+    <li>Programming: Python, MATLAB, PyTorch, OpenCV</li>
+    <li>Design: Siemens NX, SolidWorks, Inventor, CAD/CAM, CNC</li>
+   </ul>
+   <h3 style="margin-top:22px">Honors</h3>
+   <ul>
+    <li>Robert Neely Endowed Scholarship (2026–2027)</li>
+    <li>Barton Scholarship (2026–2027)</li>
+    <li>National Scholarship; National Encouragement Scholarship (China)</li>
+    <li>Bronze Award, China International College Students' "Internet+" Innovation and Entrepreneurship Competition</li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.mail{font-size:20px;font-family:Spectral,Georgia,serif;user-select:all}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--acc);background:var(--acc);color:var(--bg);font:500 15px Inter,system-ui,sans-serif;cursor:pointer}
+.foot{color:var(--mute);font-size:14px;padding-block:28px;border-top:1px solid var(--line)}
+</style>
+<section id="contact" class="band"><div class="wrap">
+ <h2>Contact</h2>
+ <div class="contact">
+  <a class="mail" href="mailto:ynie2@emich.edu">ynie2@emich.edu</a>
+  <button class="btn" id="copy" type="button">Copy email</button>
+  <span id="copied" class="note" aria-live="polite"></span>
+ </div>
+ <p class="note">Eastern Michigan University, Ypsilanti, Michigan</p>
+</div></section>
+
+<footer class="foot"><div class="wrap">Last updated December 2026.</div></footer>
+
+<script>
+{
+ const b=document.getElementById('copy'),o=document.getElementById('copied');
+ b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('ynie2@emich.edu');o.textContent='Copied.'}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.querySelector('.mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);o.textContent='Selected. Press Ctrl+C or Cmd+C.'}
+ });
+}
+</script>
+</body>
+</html>
